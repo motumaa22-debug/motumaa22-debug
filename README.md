@@ -5,6 +5,9 @@
 <br />
 
 <div align="center">
+  <a href="https://motumaa22-debug.github.io/motumaa22-debug/">
+    <img src="https://img.shields.io/badge/Live_Demo-Launch_Interactive_Showcase-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+  </a>
   <a href="https://www.linkedin.com/in/motuma-abeba-7308a0363">
     <img src="https://img.shields.io/badge/LinkedIn-Motuma_Abebe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -23,6 +26,7 @@
 I'm a **Computer Science** undergraduate at **Jimma Institute of Technology** (Expected Graduation: **2027**) in Ethiopia, focused on building practical full-stack web applications, solid relational database backends, and AI-powered tools.
 
 - 🎓 **Education:** B.Sc. in Computer Science — *Jimma Institute of Technology*
+- 🌐 **Live Demo:** [motumaa22-debug.github.io/motumaa22-debug](https://motumaa22-debug.github.io/motumaa22-debug/)
 - 🛠️ **Building:** [KnowledgeHub](https://github.com/motumaa22-debug/knowledgehub), a React + Vite + PHP + MySQL digital knowledge library
 - 🏢 **Experience:** Network Infrastructure & IT Support Intern at **Dangote Cement Ethiopia** (Cat6 cabling, PoE IP camera deployment, and network troubleshooting)
 - 🌱 **Current Focus:** Data structures & algorithms, backend architecture with PHP/MySQL, modern React patterns, and AI application development
@@ -30,15 +34,27 @@ I'm a **Computer Science** undergraduate at **Jimma Institute of Technology** (E
 
 ---
 
+### 🎬 Live Demo & Interactive Showcase
+
+Click the preview below to launch the interactive project & portfolio demo (with stack filters, dark/light theme toggle, and architecture notes):
+
+<div align="center">
+  <a href="https://motumaa22-debug.github.io/motumaa22-debug/">
+    <img src="./assets/demo-preview.svg" alt="Interactive Portfolio & Project Showcase Demo" width="100%" />
+  </a>
+</div>
+
+---
+
 ### 🚀 Featured Projects
 
 | Project | Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **KnowledgeHub** *(In Progress)* | `React` `Vite` `JavaScript` `PHP` `MySQL` | Digital knowledge library for books, proverbs, poetry, and stories with dual-stack React + PHP API & MySQL schema | [Repository](https://github.com/motumaa22-debug/knowledgehub) |
-| **Hara Delivery** | `PHP` `MySQL` `HTML` `CSS` `JavaScript` | Food delivery web application with restaurant/menu browsing, dynamic cart sessions, and order tracking | [Repository](https://github.com/motumaa22-debug/food_delivery) |
-| **Developer Portfolio** | `React 19` `Vite 8` `Tailwind CSS` | Multilingual responsive personal portfolio with theme persistence, project filtering, and resume download | [Repository](https://github.com/motumaa22-debug/motuma-portfolio) |
-| **Cooperative Store System** | `PHP` `MySQL` `HTML` `CSS` `JavaScript` | Academic system for member ledgers, shares/savings tracking, POS inventory, and audit reporting | *Academic Project* |
-| **Student Management System** | `PHP` `MySQL` `HTML` `CSS` `JavaScript` | Academic CRUD platform for student enrollment, course registration, and department queries | *Academic Project* |
+| **KnowledgeHub** *(In Progress)* | `React` `Vite` `JavaScript` `PHP` `MySQL` | Digital knowledge library for books, proverbs, poetry, and stories with dual-stack React + PHP API & MySQL schema | [Repo](https://github.com/motumaa22-debug/knowledgehub) · [Demo](https://motumaa22-debug.github.io/motumaa22-debug/) |
+| **Developer Portfolio** | `React 19` `Vite 8` `Tailwind CSS` | Multilingual responsive personal portfolio with theme persistence, project filtering, and resume download | [Repo](https://github.com/motumaa22-debug/motuma-portfolio) · [Demo](https://motumaa22-debug.github.io/motumaa22-debug/) |
+| **Hara Delivery** | `PHP` `MySQL` `HTML` `CSS` `JavaScript` | Food delivery web application with restaurant/menu browsing, dynamic cart sessions, and order tracking | [Repo](https://github.com/motumaa22-debug/food_delivery) · [Demo](https://motumaa22-debug.github.io/motumaa22-debug/) |
+| **Cooperative Store System** | `PHP` `MySQL` `HTML` `CSS` `JavaScript` | Cooperative store operations system for member ledgers, shares/savings tracking, POS inventory, and reporting | [Repo](https://github.com/motumaa22-debug/cooperative-Store) · [Demo](https://motumaa22-debug.github.io/motumaa22-debug/) |
+| **Student Management System** | `PHP` `MySQL` `HTML` `CSS` `JavaScript` | Academic CRUD platform for student enrollment, course registration, and department queries | [Demo](https://motumaa22-debug.github.io/motumaa22-debug/) |
 
 ---
 

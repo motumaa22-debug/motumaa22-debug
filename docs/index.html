@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motuma Abebe | Interactive GitHub &amp; Project Demo</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card-2: #0f172a;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+    }
+    body.light {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --card-2: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-2: #4f46e5;
+      --green: #059669;
+      --amber: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      transition: background 0.2s, color 0.2s;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 24px 16px 56px; }
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #818cf8, #f59e0b);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      cursor: pointer;
+    }
+    .btn-primary { background: #0284c7; border-color: #0284c7; color: #fff; }
+    .hero {
+      margin-top: 24px; padding: 28px; border-radius: 16px;
+      background: var(--card); border: 1px solid var(--border);
+      display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: center;
+    }
+    @media (max-width: 780px) { .hero { grid-template-columns: 1fr; } }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: rgba(56, 189, 248, 0.12); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    h1 { margin: 12px 0 8px; font-size: 32px; line-height: 1.2; }
+    .terminal {
+      background: #020617; color: #e2e8f0; border: 1px solid #334155;
+      border-radius: 12px; padding: 16px; font-family: ui-monospace, SFMono-Regular, monospace;
+      font-size: 13px; overflow-x: auto;
+    }
+    .section-head {
+      margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 12px;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      background: var(--card); border: 1px solid var(--border); color: var(--muted); cursor: pointer;
+    }
+    .filter-btn.active { background: #0284c7; border-color: #0284c7; color: #fff; }
+    .grid {
+      margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    }
+    .status {
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      background: var(--card-2); border: 1px solid var(--border); color: var(--muted);
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 11px; padding: 3px 8px; border-radius: 6px;
+      background: rgba(56, 189, 248, 0.1); color: var(--accent); font-family: ui-monospace, monospace;
+    }
+    .skills { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    details summary { cursor: pointer; font-size: 12px; font-weight: 600; color: var(--accent); }
+    details ul { margin: 8px 0 0; padding-left: 18px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="avatar">MA</div>
+        <div>
+          <strong>Motuma Abebe</strong>
+          <div class="muted" style="font-size:12px;">@motumaa22-debug · Live GitHub Profile Demo</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="themeBtn" class="btn" type="button">Toggle Light/Dark</button>
+        <a class="btn btn-primary" href="https://github.com/motumaa22-debug" target="_blank" rel="noopener">View GitHub Profile ↗</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="pill"><span class="dot"></span> Available for Internships &amp; Junior Roles</span>
+        <h1>Computer Science Student &amp; Full-Stack Builder</h1>
+        <p class="muted">
+          Undergraduate at <strong>Jimma Institute of Technology</strong> (Expected 2027) in Ethiopia.
+          Focused on React, Vite, PHP, MySQL, and practical AI &amp; IT infrastructure systems.
+        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+          <a class="btn btn-primary" href="https://github.com/motumaa22-debug/motuma-portfolio" target="_blank" rel="noopener">Portfolio Repo</a>
+          <a class="btn" href="https://www.linkedin.com/in/motuma-abeba-7308a0363" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:motumaa22@gmail.com">motumaa22@gmail.com</a>
+        </div>
+      </div>
+      <div class="terminal">
+<span style="color:#38bdf8;">const</span> motuma = {<br/>
+&nbsp;&nbsp;university: <span style="color:#34d399;">"Jimma Institute of Technology"</span>,<br/>
+&nbsp;&nbsp;graduation: <span style="color:#fbbf24;">2027</span>,<br/>
+&nbsp;&nbsp;internship: <span style="color:#93c5fd;">"Dangote Cement Ethiopia (IT)"</span>,<br/>
+&nbsp;&nbsp;stack: [<span style="color:#34d399;">"React"</span>, <span style="color:#34d399;">"PHP"</span>, <span style="color:#34d399;">"MySQL"</span>, <span style="color:#34d399;">"Java"</span>],<br/>
+&nbsp;&nbsp;openToWork: <span style="color:#38bdf8;">true</span><br/>
+};
+      </div>
+    </section>
+
+    <div class="section-head">
+      <div>
+        <h2 style="margin:0;">Interactive Project Showcase</h2>
+        <div class="muted" style="font-size:13px;">Filter projects by technology or expand architecture notes</div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-f="All">All</button>
+        <button class="filter-btn" data-f="React">React</button>
+        <button class="filter-btn" data-f="PHP">PHP</button>
+        <button class="filter-btn" data-f="MySQL">MySQL</button>
+        <button class="filter-btn" data-f="Networking">Networking</button>
+      </div>
+    </div>
+
+    <div class="grid" id="projectGrid"></div>
+
+    <h2 style="margin:36px 0 8px;">Technical Skills &amp; Experience</h2>
+    <div class="skills">
+      <div class="card"><strong>Programming</strong><div class="muted">Java, C++, Python, JavaScript, PHP</div></div>
+      <div class="card"><strong>Frontend</strong><div class="muted">React, Vite, HTML5, CSS3, Tailwind CSS</div></div>
+      <div class="card"><strong>Backend &amp; Data</strong><div class="muted">PHP REST APIs, MySQL, PDO, Relational Schema Design</div></div>
+      <div class="card"><strong>IT &amp; Networking</strong><div class="muted">Cat6 Cabling, PoE IP Cameras, DNS/DHCP, AD Observation</div></div>
+    </div>
+  </div>
+
+  <script>
+    const projects = [
+      {
+        title: "KnowledgeHub — Digital Knowledge Library",
+        status: "In Progress",
+        desc: "Dual-stack React + Vite and PHP + MySQL library organizing books, proverbs, poetry, and stories with admin curation.",
+        tags: ["React", "Vite", "JavaScript", "PHP", "MySQL"],
+        url: "https://github.com/motumaa22-debug/knowledgehub",
+        notes: [
+          "React 18 SPA with React Router v6 and protected contributor/admin routes.",
+          "PHP 8+ stateless REST API backed by MySQL/MariaDB via PDO."
+        ]
+      },
+      {
+        title: "Developer Portfolio Website",
+        status: "Completed",
+        desc: "Multilingual (EN/OM) responsive developer portfolio built with React 19, Vite 8, and Tailwind CSS with dark/light persistence.",
+        tags: ["React", "Vite", "JavaScript", "Tailwind CSS"],
+        url: "https://github.com/motumaa22-debug/motuma-portfolio",
+        notes: [
+          "Filterable project cards separating coursework, completed apps, and internship work.",
+          "Configured for static deployment on Vercel, Netlify, or GitHub Pages."
+        ]
+      },
+      {
+        title: "Hara Food Delivery System",
+        status: "Completed",
+        desc: "Web application for browsing restaurant menus, managing session shopping carts, and tracking customer orders.",
+        tags: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+        url: "https://github.com/motumaa22-debug/food_delivery",
+        notes: [
+          "Dynamic PHP session cart with subtotal and delivery fee calculation.",
+          "Relational tables for restaurants, customers, order line items, and addresses."
+        ]
+      },
+      {
+        title: "Cooperative Store Management System",
+        status: "Academic",
+        desc: "Cooperative management software for member shares/savings ledgers, POS inventory control, and periodic reports.",
+        tags: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+        url: "https://github.com/motumaa22-debug/cooperative-Store",
+        notes: [
+          "Member ledger tracking for shares, savings, and dividend allocations.",
+          "POS inventory safeguards preventing stock overselling."
+        ]
+      },
+      {
+        title: "Student Management System",
+        status: "Academic",
+        desc: "Academic record platform supporting student enrollment, course registrations, and department queries.",
+        tags: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+        url: null,
+        notes: [
+          "Full CRUD student profile and course registration workflows.",
+          "Duplicate ID validation and department/year search filters."
+        ]
+      },
+      {
+        title: "Network Infrastructure & IP Camera Support",
+        status: "Internship",
+        desc: "Industrial IT support internship at Dangote Cement Ethiopia covering Cat6 cabling, PoE cameras, and network diagnostics.",
+        tags: ["Networking", "IP Cameras", "PoE", "Cat6"],
+        url: null,
+        notes: [
+          "RJ45 crimping, patch panel termination, and PoE switch port assignment.",
+          "Diagnosed link drops with ping/traceroute and shadowed AD/DNS/DHCP."
+        ]
+      }
+    ];
+
+    let active = "All";
+    function render() {
+      const grid = document.getElementById("projectGrid");
+      grid.innerHTML = "";
+      projects
+        .filter((p) => active === "All" || p.tags.includes(active))
+        .forEach((p) => {
+          const el = document.createElement("div");
+          el.className = "card";
+          el.innerHTML = `
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+                <strong style="font-size:16px;">${p.title}</strong>
+                <span class="status">${p.status}</span>
+              </div>
+              <p class="muted" style="margin:0 0 12px;">${p.desc}</p>
+              <div class="tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}</div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:8px; border-top:1px solid var(--border); padding-top:10px;">
+              <details>
+                <summary>Architecture Notes</summary>
+                <ul>${p.notes.map((n) => `<li>${n}</li>`).join("")}</ul>
+              </details>
+              ${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" style="font-size:13px; font-weight:600;">Open Repository ↗</a>` : `<span class="muted" style="font-size:12px;">Academic / Internship Showcase</span>`}
+            </div>
+          `;
+          grid.appendChild(el);
+        });
+    }
+
+    document.getElementById("filters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      active = btn.dataset.f;
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      document.body.classList.toggle("light");
+    });
+
+    render();
+  </script>
+</body>
+</html>
