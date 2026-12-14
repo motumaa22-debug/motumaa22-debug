@@ -134,7 +134,8 @@
           Focused on React, Vite, PHP, MySQL, and practical AI &amp; IT infrastructure systems.
         </p>
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
-          <a class="btn btn-primary" href="https://github.com/motumaa22-debug/motuma-portfolio" target="_blank" rel="noopener">Portfolio Repo</a>
+          <a class="btn btn-primary" href="https://motuma-portfolio-brown.vercel.app/" target="_blank" rel="noopener">Live Portfolio</a>
+          <a class="btn" href="https://github.com/motumaa22-debug/motuma-portfolio" target="_blank" rel="noopener">Portfolio Repo</a>
           <a class="btn" href="https://www.linkedin.com/in/motuma-abeba-7308a0363" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="mailto:motumaa22@gmail.com">motumaa22@gmail.com</a>
         </div>
@@ -194,9 +195,10 @@
         desc: "Multilingual (EN/OM) responsive developer portfolio built with React 19, Vite 8, and Tailwind CSS with dark/light persistence.",
         tags: ["React", "Vite", "JavaScript", "Tailwind CSS"],
         url: "https://github.com/motumaa22-debug/motuma-portfolio",
+        live: "https://motuma-portfolio-brown.vercel.app/",
         notes: [
           "Filterable project cards separating coursework, completed apps, and internship work.",
-          "Configured for static deployment on Vercel, Netlify, or GitHub Pages."
+          "Live site: https://motuma-portfolio-brown.vercel.app/"
         ]
       },
       {
@@ -268,7 +270,8 @@
                 <summary>Architecture Notes</summary>
                 <ul>${p.notes.map((n) => `<li>${n}</li>`).join("")}</ul>
               </details>
-              ${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" style="font-size:13px; font-weight:600;">Open Repository ↗</a>` : `<span class="muted" style="font-size:12px;">Academic / Internship Showcase</span>`}
+              ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener" style="font-size:13px; font-weight:600;">Open Live Site ↗</a>` : ""}
+              ${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" style="font-size:13px; font-weight:600;">Open GitHub Repository ↗</a>` : `<span class="muted" style="font-size:12px;">No public GitHub repository yet</span>`}
             </div>
           `;
           grid.appendChild(el);
